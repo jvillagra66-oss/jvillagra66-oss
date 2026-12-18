@@ -47,7 +47,11 @@ Analista de datos enfocado en **supply chain y logística**. Convierto datos ope
 ## 🐍 Contributions Snake
 
 <p align="center">
-  <img src="https://github.com/jvillagra66-oss/jvillagra66-oss/blob/output/github-contribution-grid-snake-dark.svg?raw=true" alt="Snake eating contributions"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jvillagra66-oss/jvillagra66-oss/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvillagra66-oss/jvillagra66-oss/output/github-contribution-grid-snake.svg">
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/jvillagra66-oss/jvillagra66-oss/output/github-contribution-grid-snake-dark.svg">
+  </picture>
 </p>
 
 ## Conectate conmigo
